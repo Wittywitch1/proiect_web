@@ -40,6 +40,7 @@ if (!$result) {
 $prod = $result[0];
 ?>
 
+<?php include "navbar.php"; ?>
 <h2>Editează Produs</h2>
 <form method="post">
     Nume: <input type="text" name="name" value="<?= htmlspecialchars($prod['name']) ?>" required><br>

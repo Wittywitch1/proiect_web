@@ -1,4 +1,5 @@
 <?php
+session_start();
 require_once 'DBController.php';
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
@@ -19,6 +20,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 }
 ?>
 
+<?php include "navbar.php"; ?>
 <form method="post">
     Nume complet: <input type="text" name="name" required><br>
     Username: <input type="text" name="username" required><br>

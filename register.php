@@ -1,4 +1,5 @@
 <?php
+session_start();
 require_once 'DBController.php';
 
 $errors = [];
@@ -63,6 +64,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <title>Creare cont magazin</title>
 </head>
 <body>
+<?php include "navbar.php"; ?>
 
     <h1>Creare cont magazin</h1>
 

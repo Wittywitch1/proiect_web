@@ -1,3 +1,4 @@
+<?php session_start(); ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,54 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 
-    <style>
-.grid {
-    display: flex;
-    overflow-x: auto;
-    gap: 20px;
-}
-
-.card {
-    flex: 0 0 250px;
-    padding: 10px;
-    border: 1px solid #ddd;
-    border-radius: 10px;
-}
-
-.grid-container {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
-    width: 300px;
-}
-
-.category {
-    padding: 20px;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-}
-
-.card > :nth-child(3) {grid-column: span 3;}
-.card > :nth-child(4) {grid-column: span 3;}
-.card > *  {grid-column: span 6;}
-
-/* Category tiles */
-.barbati      { background: linear-gradient(135deg, #2cf321, #fff); }
-.femei        { background: linear-gradient(135deg, #ff16cc, #fff); }
-.accesorii    { background: linear-gradient(135deg, #fbff28, #fff); }
-.incaltaminte { background: linear-gradient(135deg, #7af6ff, #fff); }
-
-/* Product cards (softer) */
-.soft-barbati      { background: linear-gradient(135deg, #8ffc89, #fff); }
-.soft-femei        { background: linear-gradient(135deg, #f180d8, #fff); }
-.soft-accesorii    { background: linear-gradient(135deg, #f7f97e, #fff); }
-.soft-incaltaminte { background: linear-gradient(135deg, #90ecf3, #fff); }
-
-</style>
-
-
 </head>
 <body>
+<?php include "navbar.php"; ?>
     
 
 <?php 
@@ -85,13 +41,13 @@ try {
             //
             //
             //
-        //    echo "<form action='add_to_cart.php' method='post'>
-      //  <button name='product_id' value='" . $row->id . "'>Add to cart</button>
-     // </form>";
+           echo "<form action='addToCart.php' method='post'>
+       <button name='product_id' value='" . $row->id . "'>Add to cart</button>
+     </form>";
       //
       //
       //
-      //
+     //
 
             echo "<br>";
             echo "</div>";

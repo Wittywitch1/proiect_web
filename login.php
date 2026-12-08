@@ -22,7 +22,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $_SESSION['user_name'] = $user[0]['name'];
         $_SESSION['user_email'] = $user[0]['email'];
 
-        header("Location: home.php");
+        header("Location: pagina_principala.php");
         exit;
 
     } else {
@@ -40,6 +40,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 </head>
 
 <body>
+<?php include "navbar.php"; ?>
 
     <h1>Autentificare</h1>
 
@@ -65,7 +66,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         <?php } ?>
 
     </form>
-
+    
+    <br>
+    <a href="register.php">Nu ai cont? Înregistrează-te aici</a>
 </body>
 </html>
 

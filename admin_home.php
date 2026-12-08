@@ -10,6 +10,7 @@ if (!isset($_SESSION['admin_id'])) {
 $db = new DBController();
 $products = $db->getDBResult("SELECT * FROM products ORDER BY id ASC");
 
+include "navbar.php";
 echo "Bine ai venit, " . htmlspecialchars($_SESSION['admin_name']) . "! <br><br>";
 echo "<a href='admin_add_product.php'>Adaugă produs</a> | ";
 echo "<a href='logout_admin.php'>Logout</a><br><br>";

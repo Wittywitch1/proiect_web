@@ -27,6 +27,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 }
 ?>
 
+<?php include "navbar.php"; ?>
 <h2>Adaugă Produs</h2>
 <form method="post">
     Nume: <input type="text" name="name" required><br>

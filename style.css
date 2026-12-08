@@ -1,0 +1,139 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0 20px 20px;
+    background: #fafafa;
+    color: #333;
+}
+
+a {
+    color: #2b6cb0;
+}
+
+
+.navbar {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    padding: 12px 20px;
+    margin: 0 -20px 20px;
+    background: #222;
+}
+
+.navbar a {
+    color: #eee;
+    text-decoration: none;
+}
+
+.navbar a:hover,
+.navbar a.activ {
+    color: #fff;
+    border-bottom: 2px solid #68d391;
+}
+
+.navbar .brand {
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-right: auto;
+    color: #68d391;
+}
+
+form input,
+form select {
+    padding: 6px;
+    margin: 4px 0 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button,
+input[type=submit] {
+    padding: 7px 14px;
+    border: none;
+    border-radius: 5px;
+    background: #2b6cb0;
+    color: #fff;
+
+}
+
+button:hover,
+input[type=submit]:hover {
+    background: #234e85;
+}
+
+/*admin*/
+table {
+    border-collapse: collapse;
+    background: #fff;
+}
+
+th {
+    background: #eee;
+}
+
+th,
+td {
+    padding: 6px 10px;
+    border: 1px solid #ddd;
+}
+
+/* produse, categorii */
+.grid {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+}
+
+.card {
+    flex: 0 0 250px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: 300px;
+}
+
+.category {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+
+.barbati {
+    background: linear-gradient(135deg, #2cf321, #fff);
+}
+
+.femei {
+    background: linear-gradient(135deg, #ff16cc, #fff);
+}
+
+.accesorii {
+    background: linear-gradient(135deg, #fbff28, #fff);
+}
+
+.incaltaminte {
+    background: linear-gradient(135deg, #7af6ff, #fff);
+}
+
+/* Cardurile de produs (mai deschise) */
+.soft-barbati {
+    background: linear-gradient(135deg, #8ffc89, #fff);
+}
+
+.soft-femei {
+    background: linear-gradient(135deg, #f180d8, #fff);
+}
+
+.soft-accesorii {
+    background: linear-gradient(135deg, #f7f97e, #fff);
+}
+
+.soft-incaltaminte {
+    background: linear-gradient(135deg, #90ecf3, #fff);
+}
