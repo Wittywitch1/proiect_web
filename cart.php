@@ -38,6 +38,6 @@ if (count($cart_items) == 0) {
     echo "<a href='emptyCart.php'>Golește coșul</a><br><br>";
 }
 
-echo "<a href='index.php'>Continuă cumpărăturile</a><br>";
+echo "<a href='pagina_principala.php'>Continuă cumpărăturile</a><br>";
 echo "<a href='logout.php'>Logout</a>";
 ?>
