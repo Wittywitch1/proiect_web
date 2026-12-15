@@ -8,7 +8,8 @@ return new class extends Migration
 {
     public function up(): void
     {
-        Schema::table('products', function (Blueprint $table) {
+        Schema::create('products', function (Blueprint $table) {
+            $table->id();
             $table->string('name', 150);
             $table->string('category', 50);
             $table->decimal('price', 10, 2);
@@ -19,14 +20,6 @@ return new class extends Migration
 
     public function down(): void
     {
-        Schema::table('products', function (Blueprint $table) {
-            $table->dropColumn([
-                'name',
-                'category',
-                'price',
-                'quantity',
-                'image_url'
-            ]);
-        });
+        Schema::dropIfExists('products');
     }
 };

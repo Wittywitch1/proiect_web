@@ -23,6 +23,7 @@
         <a href="#">PRODUSE</a>
         <a href="#categorii">CATEGORII</a>
         <a href="#">CONTACT</a>
+        <a href="{{ route('cart.index') }}">COȘ</a>
 
         @auth
            <span class="navbar-user">
