@@ -20,7 +20,7 @@
         </a>
 
         <a href="{{ route('home') }}" class="active">ACASĂ</a>
-        <a href="#">PRODUSE</a>
+        <a href="{{ route('category.show', 'femei') }}">PRODUSE</a>
         <a href="#categorii">CATEGORII</a>
         <a href="#">CONTACT</a>
         <a href="{{ route('cart.index') }}">COȘ</a>
@@ -109,7 +109,7 @@
 
                 <a
                     class="home-category-card {{ $categoryClass }}"
-                    href="#"
+                   href="{{ route('category.show', $cat) }}"
                 >
                     <span>
                         {{ ucfirst($cat) }}

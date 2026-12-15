@@ -7,6 +7,12 @@
 </head>
 <body style="padding: 20px;">
 <h2>Editează Produs: {{ $product->name }}</h2>
+{{-- Same as on the add page: shows why AdminController::updateProduct() rejected the changes. --}}
+@if ($errors->any())
+    <div style="color: red;">
+        @foreach ($errors->all() as $error) <p>{{ $error }}</p> @endforeach
+    </div>
+@endif
 <form method="POST" action="{{ route('admin.products.edit', $product->id) }}">
     @csrf~
     <label>Nume:</label><br>
@@ -21,10 +27,10 @@
     </select><br><br>
 
     <label>Preț (RON):</label><br>
-    <input type="number" step="0.01" name="price" value="{{ $product->price }}" required><br><br>
+    <input type="number" step="0.01" min="0" name="price" value="{{ $product->price }}" required><br><br>
 
     <label>Cantitate:</label><br>
-    <input type="number" name="quantity" value="{{ $product->quantity }}" required><br><br>
+    <input type="number" min="0" step="1" name="quantity" value="{{ $product->quantity }}" required><br><br>
 
     <label>URL Imagine:</label><br>
     <input type="text" name="image_url" value="{{ $product->image_url }}" required><br><br>

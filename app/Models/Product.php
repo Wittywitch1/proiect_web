@@ -19,4 +19,15 @@ class Product extends Model
         'price' => 'decimal:2',
         'quantity' => 'integer',
     ];
+
+
+public static function categories()
+{
+    return static::select('category')
+        ->selectRaw('MIN(image_url) as image_url')
+        ->groupBy('category')
+        ->orderBy('category')
+        ->get();
+}
+
 }

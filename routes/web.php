@@ -2,19 +2,12 @@
 
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\CartController;
-use Illuminate\Support\Facades\Route;
-use App\Models\Product;
+use App\Http\Controllers\ProductController;
 use App\Http\Controllers\AdminController;
+use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    $categories = Product::select('category')
-        ->selectRaw('MIN(image_url) as image_url')
-        ->groupBy('category')
-        ->orderBy('category')
-        ->get();
-
-    return view('home', compact('categories'));
-})->name('home');
+Route::get('/', [ProductController::class, 'home'])->name('home');
+Route::get('/categorie/{category}', [ProductController::class, 'category'])->name('category.show');
 
 Route::get('/register', [AuthController::class, 'showRegister'])->name('register');
 
